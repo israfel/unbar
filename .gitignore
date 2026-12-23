@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+
+# videos and generated output
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.npz
+*.npy
+*.pkl
+*_attenuation.jpg
+*_compare.jpg
+*_vprofile.png
